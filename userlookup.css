@@ -285,7 +285,8 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__Sukari::after, .ul__Ombretta::after, .ul__Sʼmore::after, .ul__Cirera::after, .ul__Asparago::after, 
 .ul__Vete::after, .ul__Patiserie::after, .ul__Bagatela::after, .ul__Ayaba::after, .ul__Sharie::after, 
 .ul__Hagakure::after, .ul__Stuffis::after, .ul__Icecubed::after, .ul__Echostone::after, .ul__Pepperwood::after, 
-.ul__Marlena::after, .ul__Zakhar::after, .ul__Moonhaze::after, .ul__Nightflame::after {
+.ul__Marlena::after, .ul__Zakhar::after, .ul__Moonhaze::after, .ul__Arabela::after, .ul__Woodmont::after, 
+.ul__Yensid::after, .ul__Nightflame::after {
     background-size: 65px 65px;
     display: flex;
     padding: 8px;
@@ -320,6 +321,9 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
     }
 .ul__Apathetically::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/filamen_grey.gif)
+    }
+.ul__Arabela::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/oramu_green.gif)
     }
 .ul__Archive::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/ukali_faerie.gif)
@@ -549,6 +553,9 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__Notation::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/baby_mundo.gif)
     }
+.ul__Odete::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/bartamus_royal.gif)
+    }
 .ul__Ombretta::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/barlow_mutant.gif)
     }
@@ -708,8 +715,14 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__Wondere::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/hegelob_val.gif)
     }
+.ul__Woodmont::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/med_petpet_3.gif)
+    }
 .ul__Xyris::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/Fir_baby.gif)
+    }
+.ul__Yensid::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/rock_royal.gif)
     }
 .ul__Zakhar::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/gpp_quetzal_darigan.gif)
